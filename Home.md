@@ -61,7 +61,7 @@ results in CAST Management Studio:
 
 ## Source preparation and analysis configuration instructions
 none.       
-the extension will work both at analysis level (during JEE analysis) as well as at application level (after all analyzers)
+the extension will work  at application level (after all analyzers)
 
 
 ## Analysis processing
