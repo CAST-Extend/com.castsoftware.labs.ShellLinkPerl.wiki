@@ -46,15 +46,9 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 # Configuration instructions
 
-Once registered (Manage Extension with Server Manager), this extension is integrated to the normal process of a JEE analysis.
-In order to enable the Environment profile part of the extension, you need to perform the following steps:
-* Edit Application
-* Select Analysis tab
+Once registered (Manage Extension with Server Manager), this extension is integrated to the normal process of a JEE analysis and add on to Shell extension.
 
-results in CAST Management Studio:
-![Resulting pane](https://github.com/CAST-Extend/com.castsoftware.labs.spring.integration/blob/master/Add%20Spring%20Integration%20AEX%20-%20result%20in%20CMS.png)
 
-* Save settings
 
 
 # Operation instructions
