@@ -9,7 +9,7 @@ It manages the following aspects:
 * Create call  links from shell to perl program :
   - 
 * Parse *** sh** shell file
-  - generates XYZ (to be completed)
+  - 
 
 
 # In what situation should you install this extension?
