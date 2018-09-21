@@ -120,3 +120,7 @@ none
 ## Version 2.0.0 Release Notes
 *  First public version
 
+## Version 2.1.0 Release Notes
+*   Removed language pattern file and added logging for specific client
+
+
